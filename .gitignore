@@ -1,0 +1,7 @@
+/social-login
+/node_modules
+/dist
+.env.development
+.env.production
+social-app-fc7d0-firebase-adminsdk-fbsvc-d758f1d42f.json
+/Application_FCM_FE
